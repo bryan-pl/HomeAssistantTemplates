@@ -113,7 +113,7 @@ action:
           - service: evohome.set_zone_override
             data:
               entity_id: !input climate_entity
-              set_point: !input eco_temp
+              setpoint: !input eco_temp
               duration: 
                 minutes: 2
 
@@ -163,7 +163,7 @@ action:
               - service: evohome.set_zone_override
                 data:
                   entity_id: !input climate_entity
-                  set_point: !input eco_temp
+                  setpoint: !input eco_temp
                   duration: 
                     minutes: 2
 
